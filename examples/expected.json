@@ -1,0 +1,34 @@
+[
+  {
+    "status": "challenge",
+    "session": null
+  },
+  {
+    "status": "factor-rejected",
+    "session": null
+  },
+  {
+    "status": "no-challenge",
+    "session": null
+  },
+  {
+    "status": "challenge",
+    "session": null
+  },
+  {
+    "status": "credentials-rejected",
+    "session": null
+  },
+  {
+    "status": "no-challenge",
+    "session": null
+  },
+  {
+    "status": "challenge",
+    "session": null
+  },
+  {
+    "status": "authenticated",
+    "session": "training-session"
+  }
+]
